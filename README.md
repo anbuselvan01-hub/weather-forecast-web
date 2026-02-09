@@ -20,5 +20,5 @@ for real-time weather data of any city worldwide.
 Developed by **Anbuselvan**
 
 ## 🌐 Live Demo
-(Add Netlify / GitHub Pages link)
+ https://anbuselvan01-hub.github.io/weather-forecast-web/
 
